@@ -4,12 +4,15 @@ import axios from 'axios';
 // withCredentials globally — cookies automatically sent with every request
 axios.defaults.withCredentials = true;
 
-// Global 401 interceptor — redirect to login on session expiry
+// Global 401 interceptor — redirect to login only for protected routes
 axios.interceptors.response.use(
   res => res,
   err => {
-    if (err.response?.status === 401 && !err.config?.url?.includes('/api/auth/')) {
-      // Session expired — hard redirect to login
+    const url = err.config?.url || '';
+    const isAuthRequest = url.includes('/api/auth/');
+    const isPublicRoute = window.location.pathname === '/' || window.location.pathname === '/login';
+
+    if (err.response?.status === 401 && !isAuthRequest && !isPublicRoute) {
       window.location.href = '/login';
     }
     return Promise.reject(err);
