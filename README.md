@@ -1,4 +1,4 @@
-# OrderFlow — Smart Order Management System
+# SweetVision — Intelligent Visual POS & Retail Management System
 
 A full-stack MERN app with real-time order management for restaurants/food counters.
 
@@ -8,6 +8,14 @@ A full-stack MERN app with real-time order management for restaurants/food count
 - **Database**: MongoDB + Mongoose
 - **Real-time**: Socket.io (WebSockets)
 - **Auth**: JWT + bcrypt (role-based)
+
+- Project Objectives
+
+SweetVision aims to simplify retail billing and order management through an intuitive, image-based POS interface. The system allows users to identify and select sweets/products visually instead of relying heavily on text-based product searches, making the POS easier to use for users with limited digital literacy. It centralizes billing, order management, inventory tracking, and role-based operations while providing real-time updates between connected users. The objective is to make retail operations faster, simpler, more accurate, and accessible.
+
+What does it solve?
+
+Traditional POS systems often depend on text-based product searches, which can be difficult and time-consuming for users with limited digital literacy. In a sweets retail environment, where many products can have similar names, this can also lead to product selection and billing errors. SweetVision solves this through a visual, image-based POS interface where products can be identified and selected using their images. It also brings billing, order tracking, inventory management, and real-time communication into one centralized system, reducing manual effort and improving operational efficiency.
 
 ## 👤 Roles
 | Role | Access |
@@ -78,13 +86,7 @@ POST http://localhost:5000/api/auth/seed
 
 Or use the Admin Dashboard → "Seed Demo Data" button.
 
-**Demo Credentials:**
-| Username | Password | Role |
-|----------|----------|------|
-| admin | admin123 | Admin |
-| staff1 | staff123 | Staff |
-| packer1 | packer123 | Packing |
-| counter1 | counter123 | Counter |
+
 
 > ⚠️ Change passwords after first login in production!
 
