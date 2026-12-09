@@ -1,4 +1,4 @@
-# SweetVision — Intelligent Visual POS & Retail Management System
+# Green Sweet — Intelligent Visual POS & Retail Management System
 
 A full-stack MERN app with real-time order management for restaurants/food counters.
 
